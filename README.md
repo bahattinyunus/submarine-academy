@@ -1,8 +1,5 @@
 # 🌊 Denizaltı Akademisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <div align="center">
 
 ![Denizaltı Akademisi Banner](assets/banner.png)
